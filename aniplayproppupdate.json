@@ -1,0 +1,7 @@
+{
+  "versionCode": 13,
+  "versionName": "animeminusone",
+  "isMandatory": false,
+  "releaseNotes": "- Faster anime servers\n- Bug fixes",
+  "updateUrl": "https://your-download-link.com/app.apk"
+}
